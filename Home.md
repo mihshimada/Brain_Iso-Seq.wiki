@@ -1,3 +1,16 @@
+# **Data_Processing**
+
+
+# **Conversion_TPM_to_Percentage**
+
+
+
+# **Alternative_Splicing_Investigation**
+
+
+
+
+
 # **CpG_annotation**
 These programs are designed to search for methylation sites that are annotated in the genes of interest and aggregate that information. Methylation rates are assumed to be obtained using Illumina's array-based method, and in this case, it is assumed that information on methylated sites is obtained from the annotation file of EPIC BeadChip.
 
