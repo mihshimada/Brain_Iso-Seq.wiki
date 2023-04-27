@@ -29,13 +29,23 @@ python DataProcessing_4.py
 
 
 ## **Conversion_TPM_to_Percentage**
+Create a TPM table from the [samplename].talon.classification_filtered_F.tsv file created in DATA_Processing. It is necessary to list the names of the samples that you want to include in the files.txt.
 
+``
+python TPM_table.py
+``
 
+Further, calculate the proportion of expression of a certain isoform in each sample relative to the overall gene expression.
+
+``
+python Isoform_Proportion.py
+``
 
 
 ## **Alternative_Splicing_Investigation**
+Save pairs of compared isoforms in combination.txt file separated by tabs. Save information about their exons in exon_position.txt file in the specified format. Use these two files to count the structural differences between the pairs of isoforms (Count_result.txt), and output the genome position file associated with those differences.
 ``
-python DataProcessing_1.py
+python AS_Investigation.py
 ``
 
 
