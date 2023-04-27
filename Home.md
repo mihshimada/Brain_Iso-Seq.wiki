@@ -1,17 +1,48 @@
-# **Data_Processing**
+## **Data_Processing**
+These programs are designed to format merged files (the process is described in [Magdoll/cDNA_Cupcake](https://github.com/Magdoll/cDNA_Cupcake/wiki/Cupcake:-supporting-scripts-for-Iso-Seq-after-clustering-step#chain)) into suitable for data analysis based on the results of classification files output by [SQANTI3](https://github.com/ConesaLab/SQANTI3) and the chaining of multiple sample results using [TALON](https://github.com/mortazavilab/TALON).
+
+Add information about how many samples the transcript is expressed in to the analysis sample.
+
+``
+python DataProcessing_1.py
+``
+
+Add read count
+(Need to prepare the IsoSeq3 output abundance file in ./abundance.)
+
+``
+python DataProcessing_2.py
+``
 
 
-# **Conversion_TPM_to_Percentage**
+Group together isoforms that are considered identical when detected under different conditions from SQANTI3 using TALON.
+
+``
+python DataProcessing_3.py
+``
+
+Filter to retain only the isoforms expressed in multiple samples
+
+``
+python DataProcessing_4.py
+``
+
+
+## **Conversion_TPM_to_Percentage**
 
 
 
-# **Alternative_Splicing_Investigation**
+
+## **Alternative_Splicing_Investigation**
+``
+python DataProcessing_1.py
+``
 
 
 
 
 
-# **CpG_annotation**
+## **CpG_annotation**
 These programs are designed to search for methylation sites that are annotated in the genes of interest and aggregate that information. Methylation rates are assumed to be obtained using Illumina's array-based method, and in this case, it is assumed that information on methylated sites is obtained from the annotation file of EPIC BeadChip.
 
 First, you need to check the version of GencodeBasic in the Illumina annotation file and obtain gene ID (ENSG) corresponding to the transcript (ENST). Please obtain the corresponding version of the gtf file from the GENCODE website and run the following command to create the corresponding file (gene_transcript.txt).
